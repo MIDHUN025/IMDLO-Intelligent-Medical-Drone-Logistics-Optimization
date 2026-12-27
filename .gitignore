@@ -1,0 +1,94 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Temporary and OS files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE-specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# Generated machine learning model files
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.model
+*.ubj
+04_Energy_Prediction/models/*
+!04_Energy_Prediction/models/.gitkeep
+
+# Large raw datasets (preserve directory placeholders and docs)
+02_Datasets/*/*
+!02_Datasets/*/.gitkeep
+!02_Datasets/*/README.md
+*.nc
+*.grib
+*.grib2
+*.tif
+*.tiff
+*.parquet
+*.feather
+*.bag
+*.rosbag
+*.zip
+*.tar.gz
+*.7z
+
+# Experimental temporary outputs (preserve directory placeholders)
+04_Energy_Prediction/results/*
+!04_Energy_Prediction/results/.gitkeep
+05_Demand_Generation/results/*
+!05_Demand_Generation/results/.gitkeep
+06_Base_Optimization/results/*
+!06_Base_Optimization/results/.gitkeep
+07_Dynamic_Scheduling/results/*
+!07_Dynamic_Scheduling/results/.gitkeep
+08_Simulation_Engine/results/*
+!08_Simulation_Engine/results/.gitkeep
+09_Experimental_Results/logs/*
+!09_Experimental_Results/logs/.gitkeep
+
+# Frontend build artifacts (for planned React / CesiumJS dashboard)
+node_modules/
+10_Dashboard/dist/
+10_Dashboard/build/
