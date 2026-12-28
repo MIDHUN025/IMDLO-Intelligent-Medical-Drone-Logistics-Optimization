@@ -1,0 +1,785 @@
+{
+  "phase": "2.2.1",
+  "version_1_split_preserved_sha256": "4CF17F8AEFF20382CCB0FA98E428BAA28FCE83216C762FED812B39D7DA959184",
+  "task1_energy_offset_sensitivity": {
+    "a1_time_weighted_mean_offset_a": -0.1516,
+    "a1_pooled_median_offset_a": -0.15108,
+    "total_mid_flight_negative_rows": 0,
+    "hysteresis_summary_a": {
+      "n_flights_with_both_pre_and_post": 184,
+      "n_strictly_nonnegative": 184,
+      "min_a": 0.0,
+      "median_a": 0.03976,
+      "mean_a": 0.04609,
+      "p75_a": 0.04771,
+      "max_a": 0.29422
+    },
+    "operational_le500g_all": {
+      "n_flights": 195,
+      "mean_offset_est_a": -0.01015,
+      "min_offset_est_a": -0.15904,
+      "max_offset_est_a": 0.13916,
+      "mean_orig_wh": 21.2061,
+      "mean_flight_corr_wh": 21.2225,
+      "mean_a1_fixed_corr_wh": 21.3845,
+      "mean_zero_clip_wh": 21.2137,
+      "mean_active_wh": 21.1696,
+      "mean_active_flight_corr_wh": 21.1816,
+      "mean_diff_flight_corr_wh": 0.0165,
+      "mean_abs_diff_flight_corr_wh": 0.0547,
+      "max_abs_diff_flight_corr_wh": 0.4022,
+      "mean_diff_flight_corr_pct": 0.0654,
+      "max_abs_diff_flight_corr_pct": 1.0656,
+      "mean_diff_a1_fixed_wh": 0.1785,
+      "mean_diff_a1_fixed_pct": 0.8518,
+      "mean_diff_zero_clip_wh": 0.0076,
+      "mean_diff_zero_clip_pct": 0.0352,
+      "mean_diff_active_wh": -0.0365,
+      "mean_diff_active_pct": -0.1866,
+      "max_abs_diff_active_pct": 0.6301
+    },
+    "operational_le500g_by_payload_g": {
+      "0": {
+        "n_flights": 67,
+        "mean_offset_est_a": -0.00884,
+        "min_offset_est_a": -0.15108,
+        "max_offset_est_a": 0.12723,
+        "mean_orig_wh": 19.1493,
+        "mean_flight_corr_wh": 19.1612,
+        "mean_a1_fixed_corr_wh": 19.3289,
+        "mean_zero_clip_wh": 19.1559,
+        "mean_active_wh": 19.1093,
+        "mean_active_flight_corr_wh": 19.1188,
+        "mean_diff_flight_corr_wh": 0.012,
+        "mean_abs_diff_flight_corr_wh": 0.052,
+        "max_abs_diff_flight_corr_wh": 0.1825,
+        "mean_diff_flight_corr_pct": 0.0568,
+        "max_abs_diff_flight_corr_pct": 0.9944,
+        "mean_diff_a1_fixed_wh": 0.1796,
+        "mean_diff_a1_fixed_pct": 0.9406,
+        "mean_diff_zero_clip_wh": 0.0067,
+        "mean_diff_zero_clip_pct": 0.0353,
+        "mean_diff_active_wh": -0.04,
+        "mean_diff_active_pct": -0.2196,
+        "max_abs_diff_active_pct": 0.6301
+      },
+      "250": {
+        "n_flights": 62,
+        "mean_offset_est_a": -0.00866,
+        "min_offset_est_a": -0.15108,
+        "max_offset_est_a": 0.13916,
+        "mean_orig_wh": 21.434,
+        "mean_flight_corr_wh": 21.4548,
+        "mean_a1_fixed_corr_wh": 21.6129,
+        "mean_zero_clip_wh": 21.4425,
+        "mean_active_wh": 21.4,
+        "mean_active_flight_corr_wh": 21.4142,
+        "mean_diff_flight_corr_wh": 0.0208,
+        "mean_abs_diff_flight_corr_wh": 0.0591,
+        "max_abs_diff_flight_corr_wh": 0.4022,
+        "mean_diff_flight_corr_pct": 0.0674,
+        "max_abs_diff_flight_corr_pct": 1.0656,
+        "mean_diff_a1_fixed_wh": 0.179,
+        "mean_diff_a1_fixed_pct": 0.8368,
+        "mean_diff_zero_clip_wh": 0.0085,
+        "mean_diff_zero_clip_pct": 0.0353,
+        "mean_diff_active_wh": -0.0339,
+        "mean_diff_active_pct": -0.1754,
+        "max_abs_diff_active_pct": 0.462
+      },
+      "500": {
+        "n_flights": 66,
+        "mean_offset_est_a": -0.01289,
+        "min_offset_est_a": -0.15904,
+        "max_offset_est_a": 0.11132,
+        "mean_orig_wh": 23.0799,
+        "mean_flight_corr_wh": 23.0969,
+        "mean_a1_fixed_corr_wh": 23.2568,
+        "mean_zero_clip_wh": 23.0876,
+        "mean_active_wh": 23.0445,
+        "mean_active_flight_corr_wh": 23.0572,
+        "mean_diff_flight_corr_wh": 0.017,
+        "mean_abs_diff_flight_corr_wh": 0.0533,
+        "max_abs_diff_flight_corr_wh": 0.2135,
+        "mean_diff_flight_corr_pct": 0.0723,
+        "max_abs_diff_flight_corr_pct": 0.9937,
+        "mean_diff_a1_fixed_wh": 0.1769,
+        "mean_diff_a1_fixed_pct": 0.7758,
+        "mean_diff_zero_clip_wh": 0.0077,
+        "mean_diff_zero_clip_pct": 0.0351,
+        "mean_diff_active_wh": -0.0354,
+        "mean_diff_active_pct": -0.1637,
+        "max_abs_diff_active_pct": 0.4876
+      }
+    },
+    "hover_H": {
+      "n_flights": 4,
+      "mean_offset_est_a": 0.08523,
+      "min_offset_est_a": -0.00099,
+      "max_offset_est_a": 0.19084,
+      "mean_orig_wh": 17.0377,
+      "mean_flight_corr_wh": 16.9663,
+      "mean_a1_fixed_corr_wh": 17.1691,
+      "mean_zero_clip_wh": 17.0381,
+      "mean_active_wh": 17.0113,
+      "mean_active_flight_corr_wh": 16.9423,
+      "mean_diff_flight_corr_wh": -0.0714,
+      "mean_abs_diff_flight_corr_wh": 0.0718,
+      "max_abs_diff_flight_corr_wh": 0.1676,
+      "mean_diff_flight_corr_pct": -0.4053,
+      "max_abs_diff_flight_corr_pct": 0.8971,
+      "mean_diff_a1_fixed_wh": 0.1314,
+      "mean_diff_a1_fixed_pct": 0.7698,
+      "mean_diff_zero_clip_wh": 0.0004,
+      "mean_diff_zero_clip_pct": 0.0022,
+      "mean_diff_active_wh": -0.0264,
+      "mean_diff_active_pct": -0.1511,
+      "max_abs_diff_active_pct": 0.2359
+    },
+    "ancillary_A1": {
+      "n_flights": 3,
+      "mean_offset_est_a": -0.15108,
+      "min_offset_est_a": -0.16699,
+      "max_offset_est_a": -0.13518,
+      "mean_orig_wh": -0.1115,
+      "mean_flight_corr_wh": 0.0,
+      "mean_a1_fixed_corr_wh": -0.0001,
+      "mean_zero_clip_wh": 0.0,
+      "mean_active_wh": 0.0,
+      "mean_active_flight_corr_wh": 0.0,
+      "mean_diff_flight_corr_wh": 0.1115,
+      "mean_abs_diff_flight_corr_wh": 0.1115,
+      "max_abs_diff_flight_corr_wh": 0.1568,
+      "mean_diff_flight_corr_pct": -100.357,
+      "max_abs_diff_flight_corr_pct": 102.5231,
+      "mean_diff_a1_fixed_wh": 0.1115,
+      "mean_diff_a1_fixed_pct": -101.6043,
+      "mean_diff_zero_clip_wh": 0.1115,
+      "mean_diff_zero_clip_pct": -100.0073,
+      "mean_diff_active_wh": 0.1115,
+      "mean_diff_active_pct": -100.0,
+      "max_abs_diff_active_pct": 100.0
+    },
+    "ancillary_A2": {
+      "n_flights": 3,
+      "mean_offset_est_a": -0.1516,
+      "min_offset_est_a": -0.1516,
+      "max_offset_est_a": -0.1516,
+      "mean_orig_wh": 0.2049,
+      "mean_flight_corr_wh": 0.2945,
+      "mean_a1_fixed_corr_wh": 0.2945,
+      "mean_zero_clip_wh": 0.2125,
+      "mean_active_wh": 0.0028,
+      "mean_active_flight_corr_wh": 0.0029,
+      "mean_diff_flight_corr_wh": 0.0896,
+      "mean_abs_diff_flight_corr_wh": 0.0896,
+      "max_abs_diff_flight_corr_wh": 0.1448,
+      "mean_diff_flight_corr_pct": 43.9499,
+      "max_abs_diff_flight_corr_pct": 45.7448,
+      "mean_diff_a1_fixed_wh": 0.0896,
+      "mean_diff_a1_fixed_pct": 43.9499,
+      "mean_diff_zero_clip_wh": 0.0076,
+      "mean_diff_zero_clip_pct": 3.781,
+      "mean_diff_active_wh": -0.2021,
+      "mean_diff_active_pct": -98.0455,
+      "max_abs_diff_active_pct": 100.0
+    },
+    "ancillary_A3": {
+      "n_flights": 3,
+      "mean_offset_est_a": -0.1516,
+      "min_offset_est_a": -0.1516,
+      "max_offset_est_a": -0.1516,
+      "mean_orig_wh": 1.241,
+      "mean_flight_corr_wh": 1.3823,
+      "mean_a1_fixed_corr_wh": 1.3823,
+      "mean_zero_clip_wh": 1.249,
+      "mean_active_wh": 0.0045,
+      "mean_active_flight_corr_wh": 0.0046,
+      "mean_diff_flight_corr_wh": 0.1413,
+      "mean_abs_diff_flight_corr_wh": 0.1413,
+      "max_abs_diff_flight_corr_wh": 0.1479,
+      "mean_diff_flight_corr_pct": 11.3829,
+      "max_abs_diff_flight_corr_pct": 11.9495,
+      "mean_diff_a1_fixed_wh": 0.1413,
+      "mean_diff_a1_fixed_pct": 11.3829,
+      "mean_diff_zero_clip_wh": 0.008,
+      "mean_diff_zero_clip_pct": 0.6443,
+      "mean_diff_active_wh": -1.2365,
+      "mean_diff_active_pct": -99.6361,
+      "max_abs_diff_active_pct": 100.0
+    },
+    "outlier_750g_flight76": {
+      "n_flights": 1,
+      "mean_offset_est_a": -0.06361,
+      "min_offset_est_a": -0.06361,
+      "max_offset_est_a": -0.06361,
+      "mean_orig_wh": 25.8418,
+      "mean_flight_corr_wh": 25.9333,
+      "mean_a1_fixed_corr_wh": 26.0599,
+      "mean_zero_clip_wh": 25.8698,
+      "mean_active_wh": 25.821,
+      "mean_active_flight_corr_wh": 25.8793,
+      "mean_diff_flight_corr_wh": 0.0915,
+      "mean_abs_diff_flight_corr_wh": 0.0915,
+      "max_abs_diff_flight_corr_wh": 0.0915,
+      "mean_diff_flight_corr_pct": 0.354,
+      "max_abs_diff_flight_corr_pct": 0.354,
+      "mean_diff_a1_fixed_wh": 0.218,
+      "mean_diff_a1_fixed_pct": 0.8437,
+      "mean_diff_zero_clip_wh": 0.0279,
+      "mean_diff_zero_clip_pct": 0.1081,
+      "mean_diff_active_wh": -0.0208,
+      "mean_diff_active_pct": -0.0806,
+      "max_abs_diff_active_pct": 0.0806
+    }
+  },
+  "task2_route_split_audit": {
+    "v1_stratified_payload_alt": {
+      "counts": {
+        "train": 143,
+        "val": 26,
+        "test": 26
+      },
+      "by_route": {
+        "test": {
+          "R1": 24,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 2,
+          "R7": 0
+        },
+        "train": {
+          "R1": 131,
+          "R2": 1,
+          "R3": 1,
+          "R4": 1,
+          "R5": 4,
+          "R6": 3,
+          "R7": 2
+        },
+        "val": {
+          "R1": 26,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        }
+      },
+      "by_payload_g": {
+        "test": {
+          "0": 9,
+          "250": 8,
+          "500": 9
+        },
+        "train": {
+          "0": 49,
+          "250": 46,
+          "500": 48
+        },
+        "val": {
+          "0": 9,
+          "250": 8,
+          "500": 9
+        }
+      },
+      "by_speed_ms": {
+        "test": {
+          "4": 9,
+          "6": 2,
+          "8": 4,
+          "10": 6,
+          "12": 5
+        },
+        "train": {
+          "4": 27,
+          "6": 29,
+          "8": 28,
+          "10": 31,
+          "12": 28
+        },
+        "val": {
+          "4": 4,
+          "6": 7,
+          "8": 4,
+          "10": 6,
+          "12": 5
+        }
+      },
+      "by_altitude": {
+        "test": {
+          "100": 6,
+          "25": 8,
+          "25-50-100-25": 0,
+          "50": 6,
+          "75": 6
+        },
+        "train": {
+          "100": 33,
+          "25": 37,
+          "25-50-100-25": 2,
+          "50": 36,
+          "75": 35
+        },
+        "val": {
+          "100": 6,
+          "25": 8,
+          "25-50-100-25": 0,
+          "50": 6,
+          "75": 6
+        }
+      }
+    },
+    "v2_ood_route_holdout": {
+      "counts": {
+        "train_r1": 146,
+        "val_r1": 35,
+        "test_ood_non_r1_routes": 14
+      },
+      "by_route": {
+        "test_ood_non_r1_routes": {
+          "R1": 0,
+          "R2": 1,
+          "R3": 1,
+          "R4": 1,
+          "R5": 4,
+          "R6": 5,
+          "R7": 2
+        },
+        "train_r1": {
+          "R1": 146,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "val_r1": {
+          "R1": 35,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        }
+      },
+      "by_payload_g": {
+        "test_ood_non_r1_routes": {
+          "0": 9,
+          "250": 2,
+          "500": 3
+        },
+        "train_r1": {
+          "0": 47,
+          "250": 48,
+          "500": 51
+        },
+        "val_r1": {
+          "0": 11,
+          "250": 12,
+          "500": 12
+        }
+      },
+      "by_speed_ms": {
+        "test_ood_non_r1_routes": {
+          "4": 6,
+          "6": 2,
+          "8": 1,
+          "10": 4,
+          "12": 1
+        },
+        "train_r1": {
+          "4": 26,
+          "6": 24,
+          "8": 28,
+          "10": 34,
+          "12": 34
+        },
+        "val_r1": {
+          "4": 8,
+          "6": 12,
+          "8": 7,
+          "10": 5,
+          "12": 3
+        }
+      },
+      "by_altitude": {
+        "test_ood_non_r1_routes": {
+          "100": 0,
+          "25": 9,
+          "25-50-100-25": 2,
+          "50": 2,
+          "75": 1
+        },
+        "train_r1": {
+          "100": 36,
+          "25": 36,
+          "25-50-100-25": 0,
+          "50": 37,
+          "75": 37
+        },
+        "val_r1": {
+          "100": 9,
+          "25": 8,
+          "25-50-100-25": 0,
+          "50": 9,
+          "75": 9
+        }
+      }
+    },
+    "v2_loro_r6_holdout": {
+      "counts": {
+        "train": 164,
+        "val": 26,
+        "test_loro_r6": 5
+      },
+      "by_route": {
+        "test_loro_r6": {
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 5,
+          "R7": 0
+        },
+        "train": {
+          "R1": 158,
+          "R2": 0,
+          "R3": 1,
+          "R4": 0,
+          "R5": 3,
+          "R6": 0,
+          "R7": 2
+        },
+        "val": {
+          "R1": 23,
+          "R2": 1,
+          "R3": 0,
+          "R4": 1,
+          "R5": 1,
+          "R6": 0,
+          "R7": 0
+        }
+      },
+      "by_payload_g": {
+        "test_loro_r6": {
+          "0": 1,
+          "250": 2,
+          "500": 2
+        },
+        "train": {
+          "0": 57,
+          "250": 52,
+          "500": 55
+        },
+        "val": {
+          "0": 9,
+          "250": 8,
+          "500": 9
+        }
+      },
+      "by_speed_ms": {
+        "test_loro_r6": {
+          "4": 1,
+          "6": 1,
+          "8": 0,
+          "10": 2,
+          "12": 1
+        },
+        "train": {
+          "4": 33,
+          "6": 30,
+          "8": 35,
+          "10": 35,
+          "12": 31
+        },
+        "val": {
+          "4": 6,
+          "6": 7,
+          "8": 1,
+          "10": 6,
+          "12": 6
+        }
+      },
+      "by_altitude": {
+        "test_loro_r6": {
+          "100": 0,
+          "25": 3,
+          "25-50-100-25": 0,
+          "50": 1,
+          "75": 1
+        },
+        "train": {
+          "100": 39,
+          "25": 42,
+          "25-50-100-25": 2,
+          "50": 41,
+          "75": 40
+        },
+        "val": {
+          "100": 6,
+          "25": 8,
+          "25-50-100-25": 0,
+          "50": 6,
+          "75": 6
+        }
+      }
+    },
+    "v2_loro_r5_holdout": {
+      "counts": {
+        "train": 166,
+        "val": 25,
+        "test_loro_r5": 4
+      },
+      "by_route": {
+        "test_loro_r5": {
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 4,
+          "R6": 0,
+          "R7": 0
+        },
+        "train": {
+          "R1": 158,
+          "R2": 1,
+          "R3": 1,
+          "R4": 1,
+          "R5": 0,
+          "R6": 3,
+          "R7": 2
+        },
+        "val": {
+          "R1": 23,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 2,
+          "R7": 0
+        }
+      },
+      "by_payload_g": {
+        "test_loro_r5": {
+          "0": 4,
+          "250": 0,
+          "500": 0
+        },
+        "train": {
+          "0": 55,
+          "250": 54,
+          "500": 57
+        },
+        "val": {
+          "0": 8,
+          "250": 8,
+          "500": 9
+        }
+      },
+      "by_speed_ms": {
+        "test_loro_r5": {
+          "4": 2,
+          "6": 1,
+          "8": 1,
+          "10": 0,
+          "12": 0
+        },
+        "train": {
+          "4": 33,
+          "6": 33,
+          "8": 32,
+          "10": 37,
+          "12": 31
+        },
+        "val": {
+          "4": 5,
+          "6": 4,
+          "8": 3,
+          "10": 6,
+          "12": 7
+        }
+      },
+      "by_altitude": {
+        "test_loro_r5": {
+          "100": 0,
+          "25": 3,
+          "25-50-100-25": 0,
+          "50": 1,
+          "75": 0
+        },
+        "train": {
+          "100": 39,
+          "25": 43,
+          "25-50-100-25": 2,
+          "50": 41,
+          "75": 41
+        },
+        "val": {
+          "100": 6,
+          "25": 7,
+          "25-50-100-25": 0,
+          "50": 6,
+          "75": 6
+        }
+      }
+    }
+  },
+  "task3_wind_kinematics_audit": {
+    "n_r1_flights_audited": 181,
+    "body_to_enu_validation": {
+      "median_corr_Re_vs_gps_vE": 0.931,
+      "median_corr_Rn_vs_gps_vN": 0.931
+    },
+    "cruise_tilt_deg": {
+      "median_of_flight_p95_deg": 19.84,
+      "max_of_flight_p95_deg": 29.49,
+      "max_overall_deg": 45.01
+    },
+    "closed_loop_excess_airspeed_ms": {
+      "pct_flights_positive": 100.0,
+      "min_ms": 0.285,
+      "median_ms": 1.208,
+      "mean_ms": 1.373,
+      "max_ms": 4.621
+    },
+    "three_leg_ambient_wind_discrepancy_ms": {
+      "min_max_leg_diff_ms": 1.76,
+      "median_max_leg_diff_ms": 4.699,
+      "mean_max_leg_diff_ms": 5.169,
+      "max_max_leg_diff_ms": 18.982,
+      "by_commanded_speed_ms": {
+        "4": {
+          "n": 34,
+          "median_max_leg_diff_ms": 3.707,
+          "mean_max_leg_diff_ms": 3.925,
+          "mean_wspd_minus_gspd_ms": 1.824
+        },
+        "6": {
+          "n": 36,
+          "median_max_leg_diff_ms": 4.019,
+          "mean_max_leg_diff_ms": 4.184,
+          "mean_wspd_minus_gspd_ms": 1.477
+        },
+        "8": {
+          "n": 35,
+          "median_max_leg_diff_ms": 4.387,
+          "mean_max_leg_diff_ms": 4.925,
+          "mean_wspd_minus_gspd_ms": 1.417
+        },
+        "10": {
+          "n": 39,
+          "median_max_leg_diff_ms": 4.879,
+          "mean_max_leg_diff_ms": 5.36,
+          "mean_wspd_minus_gspd_ms": 1.123
+        },
+        "12": {
+          "n": 37,
+          "median_max_leg_diff_ms": 6.252,
+          "mean_max_leg_diff_ms": 7.299,
+          "mean_wspd_minus_gspd_ms": 1.079
+        }
+      }
+    },
+    "hover_wind_speed_mean_ms": [
+      {
+        "flight_id": 221,
+        "wind_speed_mean_ms": 2.689
+      },
+      {
+        "flight_id": 222,
+        "wind_speed_mean_ms": 2.373
+      },
+      {
+        "flight_id": 223,
+        "wind_speed_mean_ms": 1.89
+      },
+      {
+        "flight_id": 224,
+        "wind_speed_mean_ms": 2.257
+      }
+    ],
+    "a1_ground_wind_speed_mean_ms": [
+      {
+        "flight_id": 211,
+        "wind_speed_mean_ms": 0.091
+      },
+      {
+        "flight_id": 212,
+        "wind_speed_mean_ms": 0.139
+      },
+      {
+        "flight_id": 213,
+        "wind_speed_mean_ms": 0.147
+      }
+    ],
+    "a3_props_idle_wind_speed_mean_ms": [
+      {
+        "flight_id": 217,
+        "wind_speed_mean_ms": 0.303
+      },
+      {
+        "flight_id": 218,
+        "wind_speed_mean_ms": 0.228
+      },
+      {
+        "flight_id": 219,
+        "wind_speed_mean_ms": 0.261
+      }
+    ],
+    "ambient_wind_recovery_defensible": false
+  },
+  "task4_reconciliation": {
+    "hover_flights": [
+      {
+        "flight_id": 221,
+        "payload_g": 0.0,
+        "duration_s": 121.2,
+        "active_duration_s": 121.2,
+        "power_mean_w": 460.74,
+        "energy_trap_wh": 15.5084,
+        "energy_active_trap_wh": 15.5084
+      },
+      {
+        "flight_id": 222,
+        "payload_g": 0.0,
+        "duration_s": 142.4,
+        "active_duration_s": 139.6,
+        "power_mean_w": 472.1,
+        "energy_trap_wh": 18.6842,
+        "energy_active_trap_wh": 18.6501
+      },
+      {
+        "flight_id": 223,
+        "payload_g": 0.0,
+        "duration_s": 128.4,
+        "active_duration_s": 122.1,
+        "power_mean_w": 457.0,
+        "energy_trap_wh": 16.3119,
+        "energy_active_trap_wh": 16.2734
+      },
+      {
+        "flight_id": 224,
+        "payload_g": 0.0,
+        "duration_s": 176.61,
+        "active_duration_s": 131.8,
+        "power_mean_w": 359.85,
+        "energy_trap_wh": 17.6462,
+        "energy_active_trap_wh": 17.6133
+      }
+    ],
+    "hover_mean_energy_trap_wh": 17.0377,
+    "hover_mean_energy_active_wh": 17.0113,
+    "hover_mean_power_w": 437.42,
+    "flight76_energy_trap_wh": 25.8418,
+    "flight76_power_mean_w": 381.97,
+    "scientific_data_article_number_verified": 155,
+    "scientific_data_doi": "10.1038/s41597-021-00930-x"
+  }
+}

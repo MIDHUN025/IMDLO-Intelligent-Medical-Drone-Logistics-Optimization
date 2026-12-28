@@ -1,0 +1,275 @@
+{
+  "parameters_csv_rows": 209,
+  "parameters_csv_columns": [
+    "flight",
+    "speed",
+    "payload",
+    "altitude",
+    "date",
+    "local_time",
+    "route"
+  ],
+  "flights_zip_csv_count": 209,
+  "param_vs_zip_missing_in_zip": [],
+  "param_vs_zip_missing_in_params": [],
+  "per_flight_columns": [
+    "time",
+    "wind_speed",
+    "wind_angle",
+    "battery_voltage",
+    "battery_current",
+    "position_x",
+    "position_y",
+    "position_z",
+    "orientation_x",
+    "orientation_y",
+    "orientation_z",
+    "orientation_w",
+    "velocity_x",
+    "velocity_y",
+    "velocity_z",
+    "angular_x",
+    "angular_y",
+    "angular_z",
+    "linear_acceleration_x",
+    "linear_acceleration_y",
+    "linear_acceleration_z"
+  ],
+  "total_telemetry_rows_across_zip": 257896,
+  "total_flight_hours": 10.755,
+  "total_active_flight_hours": 8.123,
+  "total_horiz_distance_km": 94.805,
+  "total_3d_distance_km": 117.247,
+  "global_sampling_dt_s": {
+    "median": 0.12,
+    "mean": 0.1502,
+    "p05": 0.09,
+    "p95": 0.21,
+    "max": 5.28,
+    "effective_median_hz": 8.33
+  },
+  "global_column_nulls": {
+    "time": 0,
+    "wind_speed": 0,
+    "wind_angle": 0,
+    "battery_voltage": 0,
+    "battery_current": 0,
+    "position_x": 0,
+    "position_y": 0,
+    "position_z": 0,
+    "orientation_x": 0,
+    "orientation_y": 0,
+    "orientation_z": 0,
+    "orientation_w": 0,
+    "velocity_x": 0,
+    "velocity_y": 0,
+    "velocity_z": 0,
+    "angular_x": 0,
+    "angular_y": 0,
+    "angular_z": 0,
+    "linear_acceleration_x": 0,
+    "linear_acceleration_y": 0,
+    "linear_acceleration_z": 0
+  },
+  "total_exact_dup_rows": 0,
+  "total_dup_time_rows": 0,
+  "total_non_monotonic_dt": 0,
+  "total_gaps_gt_1s": 10,
+  "total_gaps_gt_5s": 1,
+  "total_neg_current_rows": 29031,
+  "total_invalid_voltage_rows": 0,
+  "total_invalid_wind_rows": 0,
+  "total_gps_jump_steps_ge200m": 0,
+  "local_time_anomalies": [
+    {
+      "flight_id": 108,
+      "date": "2019-06-24",
+      "local_time": "22:31"
+    },
+    {
+      "flight_id": 150,
+      "date": "2019-07-03",
+      "local_time": "3:10"
+    }
+  ],
+  "usability_counts": {
+    "USABLE_OPERATIONAL_LE500G": 194,
+    "ANCILLARY_GROUND_TEST": 9,
+    "USABLE_HOVER_TEST": 4,
+    "OUTLIER_GT500G_DIAGNOSTIC_ONLY": 1,
+    "USABLE_WITH_GAP_WARNING": 1
+  },
+  "route_counts": {
+    "R1": 182,
+    "R6": 5,
+    "R5": 4,
+    "H": 4,
+    "A1": 3,
+    "A2": 3,
+    "A3": 3,
+    "R7": 2,
+    "R2": 1,
+    "R3": 1,
+    "R4": 1
+  },
+  "payload_distribution_all_flights": {
+    "0.0": 80,
+    "250.0": 62,
+    "500.0": 66,
+    "750.0": 1
+  },
+  "payload_distribution_usable_operational_le500g": {
+    "0.0": 67,
+    "250.0": 62,
+    "500.0": 66
+  },
+  "energy_stats_usable_operational_le500g": {
+    "count": 195,
+    "min_wh": 12.991,
+    "median_wh": 20.682,
+    "mean_wh": 21.206,
+    "max_wh": 37.747,
+    "mean_active_wh": 21.17,
+    "max_trap_vs_rect_diff_pct": 0.5101,
+    "by_payload_g": {
+      "0": {
+        "count": 67,
+        "mean_energy_wh": 19.149,
+        "mean_active_wh": 19.109,
+        "mean_power_w": 363.34,
+        "mean_dist_m": 482.6
+      },
+      "250": {
+        "count": 62,
+        "mean_energy_wh": 21.434,
+        "mean_active_wh": 21.4,
+        "mean_power_w": 412.88,
+        "mean_dist_m": 483.7
+      },
+      "500": {
+        "count": 66,
+        "mean_energy_wh": 23.08,
+        "mean_active_wh": 23.045,
+        "mean_power_w": 437.48,
+        "mean_dist_m": 483.7
+      }
+    }
+  },
+  "proposed_split_counts": {
+    "train": 143,
+    "val": 26,
+    "test": 26,
+    "reference_ancillary_only": 9,
+    "reference_hover_only": 4,
+    "diagnostic_outlier_750g_only": 1
+  },
+  "proposed_split_by_payload_le500g": {
+    "0.0": {
+      "test": 9,
+      "train": 49,
+      "val": 9
+    },
+    "250.0": {
+      "test": 8,
+      "train": 46,
+      "val": 8
+    },
+    "500.0": {
+      "test": 9,
+      "train": 48,
+      "val": 9
+    }
+  },
+  "master_flights_csv": {
+    "present": true,
+    "size_bytes": 107068831,
+    "total_rows": 257896,
+    "columns": [
+      "flight",
+      "time",
+      "wind_speed",
+      "wind_angle",
+      "battery_voltage",
+      "battery_current",
+      "position_x",
+      "position_y",
+      "position_z",
+      "orientation_x",
+      "orientation_y",
+      "orientation_z",
+      "orientation_w",
+      "velocity_x",
+      "velocity_y",
+      "velocity_z",
+      "angular_x",
+      "angular_y",
+      "angular_z",
+      "linear_acceleration_x",
+      "linear_acceleration_y",
+      "linear_acceleration_z",
+      "speed",
+      "payload",
+      "altitude",
+      "date",
+      "time_day",
+      "route"
+    ],
+    "unique_flights": 209,
+    "null_counts": {
+      "flight": 0,
+      "time": 0,
+      "wind_speed": 0,
+      "wind_angle": 0,
+      "battery_voltage": 0,
+      "battery_current": 0,
+      "position_x": 0,
+      "position_y": 0,
+      "position_z": 0,
+      "orientation_x": 0,
+      "orientation_y": 0,
+      "orientation_z": 0,
+      "orientation_w": 0,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "velocity_z": 0,
+      "angular_x": 0,
+      "angular_y": 0,
+      "angular_z": 0,
+      "linear_acceleration_x": 0,
+      "linear_acceleration_y": 0,
+      "linear_acceleration_z": 0,
+      "speed": 0,
+      "payload": 0,
+      "altitude": 0,
+      "date": 0,
+      "time_day": 0,
+      "route": 0
+    },
+    "neg_current_rows": 29031,
+    "invalid_voltage_rows": 0
+  },
+  "raw_files_zip": {
+    "present": true,
+    "size_bytes": 106101296,
+    "file_count": 207,
+    "extension_counts": {
+      ".bag": 207
+    },
+    "flights_missing_rosbag": [
+      278,
+      279
+    ],
+    "sample_entries": [
+      "raw/1/raw.bag",
+      "raw/10/raw.bag",
+      "raw/100/raw.bag",
+      "raw/101/raw.bag",
+      "raw/102/raw.bag",
+      "raw/105/raw.bag",
+      "raw/106/raw.bag",
+      "raw/107/raw.bag",
+      "raw/108/raw.bag",
+      "raw/109/raw.bag"
+    ]
+  }
+}
