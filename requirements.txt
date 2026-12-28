@@ -11,3 +11,10 @@ ortools
 jupyter
 ipykernel
 pytest
+cdsapi>=0.7.7
+xarray
+netCDF4
+geopandas
+shapely
+pyproj
+requests
