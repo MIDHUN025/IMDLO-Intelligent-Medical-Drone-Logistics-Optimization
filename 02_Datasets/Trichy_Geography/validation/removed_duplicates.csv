@@ -1,0 +1,5 @@
+dataset,removed_name,removed_osm_ref,kept_name,kept_osm_ref,distance_m,rule_triggered
+facility_name,Mahatma Gandhi Memorial Government Hospital,node/7257166828,Mahatma Gandhi Memorial Government Hospital,way/989173710,39.8,Exact normalized name match within 39.8 m (<= 500 m)
+facility_name,Aishwarya Clinic,node/6168847387,Aishwarya Clinic,way/1229049984,26.1,Exact normalized name match within 26.1 m (<= 500 m)
+facility_name,Manapparai PHC,node/7252225691,Manapparai Government Hospital,node/7252225824,30.7,High token similarity (Jaccard=1.00) within 30.7 m (<= 250 m)
+facility_name,Musiri PHC,node/7257166818,"Government Hospital, Musiri",node/7257166790,18.1,High token similarity (Jaccard=1.00) within 18.1 m (<= 250 m)

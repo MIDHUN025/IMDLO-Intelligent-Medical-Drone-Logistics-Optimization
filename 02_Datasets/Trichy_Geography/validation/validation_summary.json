@@ -1,0 +1,82 @@
+{
+  "generated_date": "2026-12-28",
+  "study_area": "Tiruchirappalli district, Tamil Nadu, India",
+  "boundary": {
+    "area_km2_utm44n": 4511.28,
+    "osm_crosscheck_area_km2": 4500.9,
+    "area_diff_pct": 0.23,
+    "bounds_wgs84": [
+      78.16565,
+      10.29456,
+      79.01526,
+      11.40501
+    ],
+    "is_valid": true,
+    "crs": "EPSG:4326"
+  },
+  "population": {
+    "taluk_count": 9,
+    "census_year": 2011,
+    "total_population": 2722290,
+    "rural_population": 1384257,
+    "urban_population": 1338033,
+    "total_area_km2_census": 4509.0
+  },
+  "facilities_and_blood_banks": {
+    "raw_osm_elements": 469,
+    "excluded_non_healthcare_regex": 139,
+    "excluded_mortuary": 1,
+    "excluded_unnamed": 6,
+    "excluded_missing_coords": 0,
+    "excluded_outside_boundary": 0,
+    "nic_official_hospitals_found": 6,
+    "nic_hospitals_matched_in_osm": [
+      "Annal Gandhi Memorial Government Hospital , Trichy",
+      "Government Hospital , Lalgudi",
+      "Government Hospital , Manaparai",
+      "Government Hospital, Mannachanallur",
+      "Government Hospital, Musiri"
+    ],
+    "nic_hospitals_missing_from_osm": [
+      "Government Hospital, Srirangam"
+    ],
+    "medical_pre_dedup": 310,
+    "medical_duplicates_removed": 4,
+    "medical_final_count": 306,
+    "medical_type_breakdown": {
+      "Private_or_General_Hospital": 173,
+      "Clinic_or_Health_Centre": 60,
+      "PHC_or_UPHC": 51,
+      "Government_Hospital": 20,
+      "Government_Medical_College_Hospital": 2
+    },
+    "medical_verification_breakdown": {
+      "OSM_COMMUNITY_GEOCODED": 301,
+      "GOV_PORTAL_VERIFIED_OSM_GEOCODED": 5
+    },
+    "blood_bank_pre_dedup": 13,
+    "blood_bank_duplicates_removed": 0,
+    "blood_bank_final_count": 13,
+    "blood_bank_category_breakdown": {
+      "Private_or_Hospital_Blood_Bank": 5,
+      "Charitable_or_Trust": 4,
+      "Government": 2,
+      "Government_PSU_or_Railways": 2
+    },
+    "blood_bank_verification_breakdown": {
+      "OSM_GEOCODED_CROSSCHECKED_TNSACS": 13
+    }
+  },
+  "candidate_bases": {
+    "candidate_count": 18,
+    "skipped_candidates": [],
+    "airspace_zone_breakdown": {
+      "PRELIMINARY_GREEN_GT12KM": 15,
+      "PRELIMINARY_YELLOW_8_12KM_ATC_OR_60M_CEILING": 2,
+      "PRELIMINARY_YELLOW_5_8KM_ATC_REQUIRED": 1
+    },
+    "min_distance_to_votr_km": 6.55,
+    "max_distance_to_votr_km": 55.85
+  },
+  "qa_map": "02_Datasets/Trichy_Geography/maps/trichy_geography_overview.png"
+}

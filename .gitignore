@@ -57,8 +57,9 @@ desktop.ini
 04_Energy_Prediction/models/*
 !04_Energy_Prediction/models/.gitkeep
 
-# Large raw datasets (preserve directory placeholders and docs)
-02_Datasets/*/*
+# Large raw datasets (preserve directory placeholders, metadata, validation, and small processed summaries)
+02_Datasets/*/raw/*
+!02_Datasets/*/raw/.gitkeep
 !02_Datasets/*/.gitkeep
 !02_Datasets/*/README.md
 *.nc

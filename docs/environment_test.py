@@ -33,6 +33,13 @@ REQUIRED_PACKAGES: List[Tuple[str, str]] = [
     ("jupyter", "jupyter"),
     ("ipykernel", "ipykernel"),
     ("pytest", "pytest"),
+    ("cdsapi", "cdsapi"),
+    ("xarray", "xarray"),
+    ("netCDF4", "netCDF4"),
+    ("geopandas", "geopandas"),
+    ("shapely", "shapely"),
+    ("pyproj", "pyproj"),
+    ("requests", "requests"),
 ]
 
 TARGET_PYTHON: Tuple[int, int] = (3, 11)
@@ -191,6 +198,33 @@ def check_highs_solver() -> bool:
     return highspy_ok and pyomo_highs_ok
 
 
+def check_geospatial_stack() -> bool:
+    """Verify GeoPandas, Shapely, and PyProj WGS84 -> UTM Zone 44N transform."""
+    print("\n--- Checking Geospatial Stack (WGS84 -> UTM 44N) ---")
+    try:
+        import geopandas as gpd
+        from pyproj import Transformer
+        from shapely.geometry import Point
+
+        # Reference point in Tiruchirappalli city (EPSG:4326 -> EPSG:32644)
+        trichy_pt = Point(78.7047, 10.7905)
+        gdf = gpd.GeoDataFrame({"name": ["Trichy_Ref"]}, geometry=[trichy_pt], crs="EPSG:4326")
+        gdf_utm = gdf.to_crs("EPSG:32644")
+        transformer = Transformer.from_crs("EPSG:4326", "EPSG:32644", always_xy=True)
+        easting, northing = transformer.transform(78.7047, 10.7905)
+        if abs(gdf_utm.geometry.iloc[0].x - easting) < 1e-3 and abs(gdf_utm.geometry.iloc[0].y - northing) < 1e-3:
+            print(
+                f"[PASS]   GeoPandas/Shapely/PyProj UTM 44N transform succeeded "
+                f"(E={easting:.1f} m, N={northing:.1f} m)."
+            )
+            return True
+        print("[FAIL]   GeoPandas and PyProj UTM transforms disagreed.")
+        return False
+    except Exception as exc:
+        print(f"[FAIL]   Geospatial stack error: {type(exc).__name__}: {exc}")
+        return False
+
+
 def main() -> int:
     """Execute all environment verification checks and return an exit status."""
     project_root = get_project_root()
@@ -206,6 +240,7 @@ def main() -> int:
     _, missing = check_package_imports()
     numpy_ok = check_numpy_computation()
     highs_ok = check_highs_solver()
+    geo_ok = check_geospatial_stack()
 
     print("\n" + "=" * 64)
     print("Summary")
@@ -214,8 +249,9 @@ def main() -> int:
     print(f"  Package imports    : {'PASS' if not missing else f'FAIL ({len(missing)} missing)'}")
     print(f"  NumPy computation  : {'PASS' if numpy_ok else 'FAIL'}")
     print(f"  HiGHS solver       : {'PASS' if highs_ok else 'FAIL'}")
+    print(f"  Geospatial stack   : {'PASS' if geo_ok else 'FAIL'}")
 
-    all_critical_ok = (not missing) and numpy_ok and highs_ok
+    all_critical_ok = (not missing) and numpy_ok and highs_ok and geo_ok
     if all_critical_ok:
         print("\nEnvironment verification PASSED.")
         return 0
